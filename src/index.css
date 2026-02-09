@@ -1,0 +1,72 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap");
+
+/* Tailwind v4 Setup */
+@import "tailwindcss";
+
+/* Global Styles */
+body {
+  font-family: "Noto Sans Tamil", "Roboto", sans-serif;
+  background-color: #f8fafc; /* Slate-50 */
+  color: #1e293b; /* Slate-800 */
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Ensure #root takes the full height for sticky footer */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollbar beautification */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom Accordion Styling for Spacing */
+.custom-accordion .p-accordion-tab {
+  margin-bottom: 1.5rem; /* Space between tabs */
+  border-radius: 0.75rem; /* rounded-xl */
+  overflow: hidden;
+  border: 1px solid #e2e8f0; /* slate-200 */
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+.custom-accordion .p-accordion-header .p-accordion-header-link {
+  background-color: #ffffff;
+  border: none;
+  border-bottom: 1px solid transparent;
+  padding: 1.25rem;
+  transition: background-color 0.2s;
+  border-radius: 0.75rem;
+}
+
+.custom-accordion .p-accordion-tab.p-accordion-tab-active .p-accordion-header .p-accordion-header-link {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  border-bottom: 1px solid #e2e8f0;
+  background-color: #f8fafc; /* slate-50 */
+}
+
+.custom-accordion .p-accordion-content {
+  border: none;
+  border-top: none;
+  background-color: #ffffff;
+  padding: 1.25rem;
+  border-bottom-left-radius: 0.75rem;
+  border-bottom-right-radius: 0.75rem;
+}
